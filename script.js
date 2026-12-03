@@ -54,7 +54,7 @@ filters.forEach(filter => {
                     { transform: "scale(0)", opacity: 0 }
                 ],
                 {
-                    duration: 200,
+                    duration: 100,
                     easing: "ease-in",
                     fill: "forwards"
                 }
@@ -94,7 +94,7 @@ filters.forEach(filter => {
                                 { transform: "translate(0, 0)" }
                             ],
                             {
-                                duration: 450,
+                                duration: 300,
                                 easing: "cubic-bezier(0.22, 1, 0.36, 1)"
                             }
                         ).finished
@@ -111,7 +111,7 @@ filters.forEach(filter => {
                             { transform: "scale(1)", opacity: 1 }
                         ],
                         {
-                            duration: 300,
+                            duration: 200,
                             easing: "ease-out"
                         }
                     ).finished

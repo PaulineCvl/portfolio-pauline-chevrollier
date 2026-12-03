@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     background-color: #F1F2F5;
     padding:4% 12%;
@@ -23,12 +27,10 @@ h1, p {
     justify-content: space-between;
 }
 
-.justify-self-end {
-    justify-self: end;
-}
-
-.mb-3 {
-    margin-bottom: 1rem;
+@media (min-width: 769px) {
+    .justify-self-end {
+        justify-self: end;
+    }
 }
 
 .w-100 {
@@ -41,6 +43,10 @@ h1, p {
 
 .w-60 {
     width: 60%;
+}
+
+.mb-3 {
+    margin-bottom: 1rem;
 }
 
 h1 {
@@ -61,6 +67,10 @@ h1 {
     text-transform: uppercase;
     font-size: 14px;
     margin-left: .5rem;
+}
+
+.filters {
+    width: 60%;
 }
 
 .button {
@@ -457,17 +467,6 @@ h1 {
     transform: translateY(-50%) scale(1.1);
 }
 
-@media (max-width: 768px) {
-    .visionneuse-prev {
-        left: 10px;
-    }
-
-    .visionneuse-next {
-        right: 10px;
-    }
-}
-
-
 .full-image {
     text-align: center;
     height: 85vh;
@@ -490,4 +489,74 @@ h1 {
     width: 40px;
     margin: 3% 50% 1% 0;
     cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 5%;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .name {
+        font-size: 12px;
+    }
+
+    .filters {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .button {
+        margin: 5px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modale {
+        margin: 0;
+        height: 100vh;
+        width: 100%;
+        overflow-y: scroll;
+        background-color: #F1F2F5;
+    }
+
+    .modale>div {
+        margin: 0;
+        height: 100vh;
+        width: 100%;
+        border-radius: 0;
+        grid-template-areas:
+            "header"
+            "presentation"
+            "image";
+        grid-template-columns: 100%;
+        padding: 30px;
+    }
+
+    .modale-image {
+        padding: 0;
+        gap: 0;
+        overflow:visible;
+    }
+
+    .close-visionneuse {
+        margin: 3% 45% 4% 0;
+    }
+
+    .visionneuse-prev {
+        left: 10px;
+    }
+
+    .visionneuse-next {
+        right: 10px;
+    }
+
+    .image-rs {
+        width: 90%;
+    }
 }
